@@ -49,6 +49,9 @@
     <PackageReference Include="MaterialDesignColors" Version="5.2.1" />
     <PackageReference Include="MaterialDesignThemes" Version="5.2.1" />
     <PackageReference Include="MaterialDesignThemes.MahApps" Version="5.2.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="9.0.0" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.135" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <PackageReference Include="Prism.DryIoc" Version="8.1.97" />
@@ -59,6 +62,43 @@
   <ItemGroup>
     <ProjectReference Include="..\YC.ApplicationService\YC.ApplicationService.csproj" />
     <ProjectReference Include="..\YC.Model\YC.Model.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Bifrost.Security">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Bifrost.Security.dll</HintPath>
+	  <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
+    <Reference Include="Solnet.Extensions">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Solnet.Extensions.dll</HintPath>
+      <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
+    <Reference Include="Solnet.KeyStore">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Solnet.KeyStore.dll</HintPath>
+      <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
+    <Reference Include="Solnet.Metaplex">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Solnet.Metaplex.dll</HintPath>
+      <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
+    <Reference Include="Solnet.Programs">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Solnet.Programs.dll</HintPath>
+      <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
+    <Reference Include="Solnet.Rpc">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Solnet.Rpc.dll</HintPath>
+      <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
+    <Reference Include="Solnet.Wallet">
+      <HintPath>..\Sdk\YC.Solana\Solnet-dll\Solnet.Wallet.dll</HintPath>
+      <Private>true</Private>
+      <CopyLocal>true</CopyLocal>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Assets\Images\logo.png">
